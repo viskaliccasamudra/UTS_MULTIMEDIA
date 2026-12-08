@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fun English Class – Animation Principles in Web</title>
+<meta name="description" content="Presentasi interaktif penerapan prinsip animasi web pada pembelajaran Bahasa Inggris kelas 3-4 SD">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress"><span id="bar"></span></div>
+<button id="motionBtn" class="motion-btn" aria-pressed="false">🐢 Kurangi animasi</button>
+<main id="deck">
+
+<section class="slide hero" id="judul">
+  <div class="letters" aria-hidden="true"><span style="--i:0">A</span><span style="--i:1">B</span><span style="--i:2">C</span></div>
+  <h1>Fun English Class</h1>
+  <p class="lead">Penerapan <b>Animation Principles in Web</b> pada pembelajaran Bahasa Inggris kelas 3–4 SD</p>
+  <div class="names"><p>Viska Licca Samudra – 090</p><p>Ailsa Nur Catherine – 015</p></div>
+  <p class="muted">Proyek UTS Multimedia IF562528 – Universitas PGRI Ronggolawe Tuban</p>
+  <button class="btn big" data-goto="menu">Mulai belajar</button>
+</section>
+
+<section class="slide" id="menu">
+  <h2>Main Menu</h2>
+  <p>Pilih bagian yang ingin dibuka.</p>
+  <div class="menu-grid stagger">
+    <button class="menu-btn" data-goto="tujuan"><span>🎯</span>Tujuan</button>
+    <button class="menu-btn" data-goto="fruits"><span>📚</span>Materi English</button>
+    <button class="menu-btn" data-goto="game"><span>🎮</span>Game</button>
+    <button class="menu-btn" data-goto="quiz"><span>📝</span>Quiz</button>
+    <button class="menu-btn" data-goto="referensi"><span>🔗</span>Referensi</button>
+    <button class="menu-btn" data-goto="kesimpulan"><span>💡</span>Kesimpulan</button>
+    <button class="menu-btn" data-goto="penutup"><span>👋</span>Penutup</button>
+  </div>
+</section>
+
+<section class="slide" id="tujuan">
+  <h2>🎯 Tujuan</h2>
+  <ul class="list stagger">
+    <li>Siswa mengenal kosakata <b>fruits, animals, colors,</b> dan <b>numbers</b> dalam Bahasa Inggris.</li>
+    <li>Siswa bisa mendengar dan menirukan pengucapan setiap kata.</li>
+    <li>Siswa berlatih lewat game dan quiz yang memberi umpan balik langsung.</li>
+    <li>Menunjukkan bagaimana prinsip animasi web membuat belajar lebih menarik.</li>
+  </ul>
+</section>
+
+<section class="slide" id="fruits">
+  <h2>🍎 Fruits</h2>
+  <p>Klik kartu untuk membalik dan mendengar nama buahnya.</p>
+  <div class="cards grid" id="fruitCards">
+    <button class="flip" data-say="apple"><span class="inner"><span class="face">🍎</span><span class="face back">Apple</span></span></button>
+    <button class="flip" data-say="banana"><span class="inner"><span class="face">🍌</span><span class="face back">Banana</span></span></button>
+    <button class="flip" data-say="orange"><span class="inner"><span class="face">🍊</span><span class="face back">Orange</span></span></button>
+    <button class="flip" data-say="grapes"><span class="inner"><span class="face">🍇</span><span class="face back">Grapes</span></span></button>
+    <button class="flip" data-say="watermelon"><span class="inner"><span class="face">🍉</span><span class="face back">Watermelon</span></span></button>
+    <button class="flip" data-say="strawberry"><span class="inner"><span class="face">🍓</span><span class="face back">Strawberry</span></span></button>
+  </div>
+  <p class="principle">✨ Prinsip animasi: Staging &amp; Follow-through</p>
+</section>
+
+<section class="slide" id="animals">
+  <h2>🐾 Animals</h2>
+  <p>Klik hewan untuk mendengar namanya dan suaranya.</p>
+  <div class="grid">
+    <button class="animal card" data-say="The cat says meow"><span class="emoji">🐱</span><b>Cat</b><small>meow</small></button>
+    <button class="animal card" data-say="The dog says woof"><span class="emoji">🐶</span><b>Dog</b><small>woof</small></button>
+    <button class="animal card" data-say="The cow says moo"><span class="emoji">🐮</span><b>Cow</b><small>moo</small></button>
+    <button class="animal card" data-say="The duck says quack"><span class="emoji">🦆</span><b>Duck</b><small>quack</small></button>
+    <button class="animal card" data-say="The frog says ribbit"><span class="emoji">🐸</span><b>Frog</b><small>ribbit</small></button>
+    <button class="animal card" data-say="The lion says roar"><span class="emoji">🦁</span><b>Lion</b><small>roar</small></button>
+  </div>
+  <p class="principle">✨ Prinsip animasi: Squash &amp; Stretch, Anticipation</p>
+</section>
+
+<section class="slide" id="colors">
+  <h2>🎨 Colors</h2>
+  <p>Klik kata warna untuk mewarnai balon.</p>
+  <div class="balloon-wrap"><div class="balloon" id="balloon"></div><p class="word" id="colorWord">Pick a color!</p></div>
+  <div class="row" id="colorBtns">
+    <button class="btn" style="background:#E5484D" data-c="#E5484D">Red</button>
+    <button class="btn" style="background:#3B6FE0" data-c="#3B6FE0">Blue</button>
+    <button class="btn" style="background:#1F9E8A" data-c="#2BB5A0">Green</button>
+    <button class="btn" style="background:#B98100" data-c="#FFC23C">Yellow</button>
+    <button class="btn" style="background:#8A4FD8" data-c="#8A4FD8">Purple</button>
+  </div>
+  <p class="principle">✨ Prinsip animasi: Timing &amp; Easing (transisi warna)</p>
+</section>
+
+<section class="slide" id="numbers">
+  <h2>🔢 Numbers 1–10</h2>
+  <p>Klik <b>Add apple</b> dan hitung bersama!</p>
+  <div class="basket" id="basket" aria-live="polite"></div>
+  <p class="word" id="numWord">zero</p>
+  <div class="row"><button class="btn" id="addApple">Add apple 🍎</button><button class="btn alt" id="resetApple">Reset</button></div>
+  <p class="principle">✨ Prinsip animasi: Easing (apel jatuh dan memantul)</p>
+</section>
+
+<section class="slide" id="game">
+  <h2>🎮 Game: Memory Match</h2>
+  <p>Temukan pasangan gambar yang sama. Setiap pasangan akan diucapkan dalam Bahasa Inggris.</p>
+  <div class="memory" id="memory"></div>
+  <div class="row"><span class="word" id="memInfo">Moves: 0</span><button class="btn alt" id="memReset">Main lagi</button></div>
+</section>
+
+<section class="slide" id="quiz">
+  <h2>📝 Quiz</h2>
+  <div class="quiz" id="quizBox"><p class="q"></p><div class="opts"></div><p class="fb" aria-live="polite"></p></div>
+</section>
+
+<section class="slide" id="referensi">
+  <h2>🔗 Referensi</h2>
+  <p>Klik untuk membuka sumber.</p>
+  <ol class="list refs">
+    <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations" target="_blank" rel="noopener">MDN Web Docs – CSS animations</a></li>
+    <li><a href="https://m3.material.io/styles/motion/overview" target="_blank" rel="noopener">Material Design 3 – Motion</a></li>
+    <li><a href="https://web.dev/articles/prefers-reduced-motion" target="_blank" rel="noopener">web.dev – prefers-reduced-motion</a></li>
+    <li><a href="https://learnenglishkids.britishcouncil.org/" target="_blank" rel="noopener">British Council – LearnEnglish Kids</a></li>
+    <li><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary (pengucapan kata)</a></li>
+    <li><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">W3C – WCAG 2.2</a></li>
+    <li>Thomas, F. &amp; Johnston, O. (1981). <i>The Illusion of Life: Disney Animation</i>.</li>
+  </ol>
+  <p class="muted">Gambar memakai emoji Unicode. Suara memakai Web Speech API bawaan browser.</p>
+</section>
+
+<section class="slide" id="kesimpulan">
+  <h2>💡 Kesimpulan</h2>
+  <ul class="list">
+    <li>Animasi yang punya tujuan membantu anak fokus, mengingat kata, dan tahu jawabannya benar atau salah.</li>
+    <li>Prinsip yang dipakai: timing, easing, squash &amp; stretch, anticipation, staging, follow-through.</li>
+    <li>Animasi harus singkat (200–500 ms) dan bisa dimatikan demi kenyamanan semua pengguna.</li>
+  </ul>
+  <h3>Contoh nyata</h3>
+  <div class="grid">
+    <details class="card"><summary>🦉 Duolingo</summary><p>Maskot Duo melompat dan bersorak saat jawaban benar sebagai feedback.</p></details>
+    <details class="card"><summary>🧸 Khan Academy Kids</summary><p>Karakter hewan bergerak lebih dulu untuk menunjukkan apa yang harus diklik anak.</p></details>
+    <details class="card"><summary>🇬🇧 LearnEnglish Kids</summary><p>Game kosakata British Council memakai animasi singkat untuk memberi pujian.</p></details>
+  </div>
+</section>
+
+<section class="slide hero" id="penutup">
+  <div class="letters" aria-hidden="true"><span style="--i:0">B</span><span style="--i:1">y</span><span style="--i:2">e</span><span style="--i:3">!</span></div>
+  <h1>Thank you!</h1>
+  <p class="lead">Terima kasih sudah belajar bersama kami.</p>
+  <div class="names"><p>Viska Licca Samudra – 090</p><p>Ailsa Nur Catherine – 015</p></div>
+  <button class="btn big" data-goto="menu">Kembali ke Main Menu</button>
+</section>
+
+</main>
+<nav class="nav" aria-label="Navigasi slide">
+  <button id="prev" class="nav-btn">◀ <span>Previous</span></button>
+  <button id="home" class="nav-btn home" data-goto="menu">🏠 <span>Main Menu</span></button>
+  <span id="count">1 / 12</span>
+  <button id="next" class="nav-btn">Next <span>▶</span></button>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
