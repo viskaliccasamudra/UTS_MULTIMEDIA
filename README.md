@@ -3,6 +3,8 @@
 Proyek UTS Multimedia (IF562528) – **Opsi 1: Presentasi Interaktif**
 Viska Licca Samudra (090) & Ailsa Nur Catherine (015)
 
+ **Live demo:** https://viskaliccasamudra.github.io/UTS_MULTIMEDIA/
+
 ## Deskripsi
 Presentasi web interaktif 12 slide bertema **Animation Principles in Web**, diterapkan pada materi Bahasa Inggris kelas 3–4 SD: buah, hewan, warna, dan angka.
 
